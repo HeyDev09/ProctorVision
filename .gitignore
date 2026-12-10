@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.vscode/
+.idea/
+# session reports and evidence snapshots (contain webcam images)
+data/
+# downloaded model weights
+*.pt
